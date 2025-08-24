@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+</head>
+<body>
+  <main class="container">
+    <section class="report-header">
+      <div class="user">
+        <img class="user__avatar" src="images/image-jeremy.png" alt="Jeremy Robson avatar" width="85px" height="85px">
+        <h1 class="user__header">
+          Report for
+          <span class="user__name">Jeremy Robson</span>
+        </h1>  
+      </div>
+      <nav class="timeframes">
+        <button 
+          class="timeframes"
+          type="button" 
+          data-timeframe="daily"
+          aria-pressed="false"
+        >
+          Daily
+        </button>
+        <button 
+          class="timeframes"
+          type="button" 
+          data-timeframe="weekly"
+          aria-pressed="true"
+        >
+          Weekly
+        </button>
+        <button 
+          class="timeframes"
+          type="button" 
+          data-timeframe="monthly"
+          aria-pressed="false"
+        >
+          Monthly
+        </button>
+      </nav>   
+    </section>
+    
+    <section class="report"></section>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </main>
+</body>
+</html>
